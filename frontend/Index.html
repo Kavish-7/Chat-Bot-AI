@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QWEN AI | Smart Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2>QWEN AI</h2>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Building a Smarter Future with AI</h1>
+        <p>Explore intelligent solutions that make everyday work simpler.</p>
+        <a href="#services" class="hero-button">Explore Services</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="content-section">
+        <h2>About Us</h2>
+        <p>We create smart digital experiences powered by artificial intelligence.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="content-section">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+            <div class="service-card">
+                <h3>AI Solutions</h3>
+                <p>Intelligent tools for modern challenges.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Automation</h3>
+                <p>Making workflows faster and easier.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Smart Assistance</h3>
+                <p>AI-powered support whenever you need it.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Chat Button -->
+    <button id="chat-toggle" aria-label="Open chat">💬</button>
+
+    <!-- Chat Window -->
+    <div id="chat-widget" class="chat-widget hidden">
+        <div class="chat-header">
+            <h3>QWEN AI Assistant</h3>
+            <button id="chat-close" aria-label="Close chat">×</button>
+        </div>
+
+        <div id="chat-messages" class="chat-messages">
+            <p class="bot-message">Hello! How can I help you today?</p>
+        </div>
+
+        <form id="chat-form" class="chat-input-area">
+            <input
+                id="chat-input"
+                type="text"
+                placeholder="Type your message..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
